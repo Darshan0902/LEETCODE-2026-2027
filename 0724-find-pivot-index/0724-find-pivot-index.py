@@ -1,11 +1,6 @@
 class Solution:
-    def pivotIndex(self, nums: List[int]) -> int:
-        n = len(nums)
-        l_sum = 0
-        total_sum =  sum(nums)
-        for i in range(0,n):
-            r_sum  = total_sum - l_sum - nums[i]
-            if l_sum == r_sum:
+    def pivotIndex(self, nums: list[int]) -> int:
+        for i in range(0,len(nums)):
+            if sum(nums[:i]) == sum(nums[i+1:]):
                 return i
-            l_sum += nums[i]
         return -1
