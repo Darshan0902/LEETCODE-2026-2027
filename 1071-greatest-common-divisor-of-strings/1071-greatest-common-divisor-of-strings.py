@@ -6,3 +6,5 @@ class Solution:
         n = len(str2)
         final_l = math.gcd(m,n)
         return (str1[:final_l])
+ 
+
