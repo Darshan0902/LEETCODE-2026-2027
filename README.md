@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0189-rotate-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0628-maximum-product-of-three-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2413-smallest-even-multiple](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2413-smallest-even-multiple) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2607-make-k-subarray-sums-equal) |
 | [3536-maximum-product-of-two-digits](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/3536-maximum-product-of-two-digits) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [2413-smallest-even-multiple](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2413-smallest-even-multiple) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2607-make-k-subarray-sums-equal) |
 ## Linked List
 |  |
