@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0334-increasing-triplet-subsequence) |
+| [0495-teemo-attacking](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0495-teemo-attacking) |
 | [0605-can-place-flowers](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0643-maximum-average-subarray-i) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0495-teemo-attacking](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0495-teemo-attacking) |
 | [0735-asteroid-collision](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2390-removing-stars-from-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2553-separate-the-digits-in-an-array) |
