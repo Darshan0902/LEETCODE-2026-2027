@@ -1,18 +1,22 @@
 class Solution:
-    def asteroidCollision(self, asteroids: List[int]) -> List[int]:
+    def asteroidCollision(self, asteroids: list[int]) -> list[int]:
         stack = []
         for asteroid in asteroids:
-            survived = True
+            alive = 1
+            if not stack:
+                stack.append(asteroid)
+                continue
             while stack and stack[-1] > 0 and asteroid < 0:
-                if stack[-1] > abs(asteroid):
-                    survived = False
+                if abs(stack[-1]) > abs(asteroid):
+                    alive = 0
                     break
-                elif stack[-1] == abs(asteroid):
-                    survived = False
+                elif abs(stack[-1]) < abs(asteroid):
                     stack.pop()
-                    break
+                    alive = 1
                 else:
                     stack.pop()
-            if survived:
+                    alive = 0 
+                    break
+            if alive:
                 stack.append(asteroid)
         return stack
