@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1732-find-the-highest-altitude](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1732-find-the-highest-altitude) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2553-separate-the-digits-in-an-array) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2607-make-k-subarray-sums-equal) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2390-removing-stars-from-a-string) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2645-minimum-additions-to-make-valid-string) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
