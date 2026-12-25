@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/0021-merge-two-sorted-lists) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Darshan0902/LEETCODE-2026-2027/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Euclidean Algorithm
 |  |
 | ------- |
